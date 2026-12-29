@@ -1,132 +1,47 @@
-# Grofers Clone — White-Label Quick-Commerce Grocery Delivery Platform by Miracuves
+# Grofers Clone by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxdemo.mimeld.com)
-[![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/grofers-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/grofers-clone/#features)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/grofers-clone/#features)
+Grofers clone script for an online grocery delivery app: store logins, own stock, serviceable areas and area fees.
 
-**MXDemo** is a production-ready, white-label Grofers clone: a complete quick-commerce grocery platform with customer, store-ops, and picker apps — delivered with **100% source code ownership** in **6 working days**.
+**[See the live demo](https://miracuves.com/grofers-clone/#demo)** · **[Solution page](https://miracuves.com/grofers-clone/)** · **[Talk to us](https://miracuves.com/contact/)**
 
-> 🛒 **See it running before you talk to anyone.** Live customer app, store ops console, picker app, and admin dashboard — demo credentials are printed on the [solution page](https://miracuves.com/grofers-clone#demo). No sales call required.
+## Main features
 
----
+- Store Panel & Self-Managed Stock
+- Store Order Desk
+- Commission & Store Payouts
+- Coverage Areas & Serviceable Zones
+- Fee Rules by Shop, Area & Weight
+- Rider App & Assignment
+- Home Screen, Search & Product Pages
+- Checkout & Live Tracking
+- Sign-Up, OTP Login & Delivery Address
+- Reorders, Reviews & Rewards
+- Alerts, Support Chat & Languages
+- Operator Console & Reports
 
-## 🚀 Live Demos
+## Price
 
-| Environment | URL | What you can test |
-|---|---|---|
-| 📱 Customer App (Android) | [mas.mimeld.com](https://mas.mimeld.com) | Search products, smart lists, scheduled delivery, live tracking |
-| 🏪 Store Ops Dashboard | [Solution page → Demo](https://miracuves.com/grofers-clone#demo) | Inventory sync, SKU mgmt, promotions, picking routes |
-| 📦 Picker App | [Solution page → Demo](https://miracuves.com/grofers-clone#demo) | Pick lists, store routing, batched fulfilment, instant pay |
-| 🛠️ Admin Console | [Solution page → Demo](https://miracuves.com/grofers-clone#demo) | Dark stores, inventory, commissions, demand forecasting |
+**$2,499**, one-time, in USD.
 
-Demo credentials for all environments: **[miracuves.com/grofers-clone → Demo section](https://miracuves.com/grofers-clone/#demo)**
+Prices checked 29 December 2026. The [solution page](https://miracuves.com/grofers-clone/#pricing) always shows the current price.
 
----
+## What is included
 
-## ✨ What Makes This Grofers Clone Different
+- Full source code, handed over to you
+- Your name, logo and colors
+- Delivery in 6 working days for the ready-made build; custom work is scoped separately
+- 60 days of guidance, 6 months of priority bug fixes and 12 months of Android and iOS compliance updates
 
-Most grocery-delivery scripts stop at "search + checkout." This platform ships with the features that actually run a quick-commerce *business*:
+The full list is in [what's included](https://miracuves.com/grofers-clone/#included), and common questions are answered in the [FAQ](https://miracuves.com/grofers-clone/#faq).
 
-- **10-Minute Delivery Engine** — dark-store geo-fencing, picker-routing AI, and rider batching designed for the 10-minute promise Blinkit built on
-- **Smart Substitution Engine** — when an item is out of stock, the system suggests the closest match (size, brand, price) and offers 1-tap customer approval
-- **Multi-Tier Inventory** — warehouses → dark stores → micro-fulfilment → rider — single inventory model that tracks SKU location in real time
-- **Expiry & Waste Reduction** — automatic markdown rules based on days-to-expiry, supplier returns workflow, and waste analytics by category
-- **B2B & B2C Unified** — same platform serves household customers and HoReCa businesses with separate pricing, invoicing, and credit terms
+## About this repository
 
-## 📦 Core Features
+This is a product overview. The source code is delivered to clients on purchase and is not published here.
 
-**Customer:** search products · smart lists · scheduled delivery · live order tracking · substitutions handling · multi-payment · loyalty rewards · 10-min express delivery
+## About Miracuves
 
-**Store Manager:** inventory sync · SKU management · promotions · expiry tracking · dark-store ops · picking routes · supplier management
-
-**Delivery Partner:** pick-list navigation · store-aware routing · batch deliveries · instant pay · performance metrics
-
-**Admin:** dark-store network · dynamic inventory · category management · commission engine · demand forecasting · regional pricing
-
-## 🏗️ Architecture
-
-```mermaid
-flowchart LR
-    A[Customer App<br/>Flutter]
-    B[Store Ops Dashboard]
-    W[Picker App<br/>Flutter]
-    AD[Admin Console]
-    A --> G[REST API<br/>Node.js]
-    B --> G
-    W --> G
-    AD --> G
-    G --> DB[(MongoDB)]
-    G --> ML[ML Service<br/>Demand Forecast]
-    ML --> A
-    G --> PAY[Stripe/Razorpay/COD]
-    G --> MAP[Mapbox Routing]
-```
-
-**Stack:** Flutter mobile apps · Node.js backend · MongoDB for product catalog · Redis for inventory locks · ML service for demand forecasting · Stripe, Razorpay, COD support
-
-## 📋 What’s Included
-
-- ✅ Full source code — backend, web, mobile apps, panels (no encryption, no license locks)
-- ✅ Deployment to your servers & app store submission assistance
-- ✅ Your branding — white-label rename, logo, colors, domain
-- ✅ 60 days post-launch support + 12 months of free updates
-- ✅ Documentation & handover
-
-**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/grofers-clone/#features) — no "contact us for quote" games.
-
-## 🆚 Why Not Build From Scratch?
-
-Custom quick-commerce platforms run $80k–$350k and 5–10 months. A proven white-label base gets you to market in 6 working days for a fraction of that, with your budget preserved for dark-store buildout and rider incentives.
-
-## 📚 Resources
-
-- 📖 [Grofers Clone — Full Solution Page](https://miracuves.com/grofers-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Grocery Delivery App Cost in 2026?](https://miracuves.com/grofers-clone#features) pricing breakdown & what's included
-- 📝 [Best Grofers Clone Script in 2026](https://miracuves.com/grofers-clone#features) features, pricing & launch guide
-- 🧠 [Why Dark Stores Beat Hyperlocal Warehouses](https://miracuves.com/grofers-clone#features) lessons from Blinkit & Zepto
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/grofers-clone#faq) every claim we make, verified
-- 💻 [Grofers Clone — Technical Stack](https://miracuves.com/grofers-clone#techstack) languages, databases, infra, payments, hosting
-- 🔄 [Grofers Clone — How It Works / User Flow](https://miracuves.com/grofers-clone#flow) step-by-step product walkthrough
-
-## 🏢 About Miracuves
-
-[Miracuves Solutions](https://miracuves.com) builds white-label clone apps and custom software from Mumbai, India — 90+ ready-made solutions, live demos for every product, transparent pricing, and delivery in 6 working days. Operating since 2010.
-
-**Talk to us:** [WhatsApp](https://wa.me/919830009649) · [Schedule a consultation](https://miracuves.com/schedule-consultation/) · [miracuves.com](https://miracuves.com)
+[Miracuves](https://miracuves.com/) is a software company in Mumbai, India, building ready-made and custom software since 2010. Every figure we publish is explained in our [facts ledger](https://miracuves.com/facts/), and client work is in the [portfolio](https://miracuves.com/portfolio/).
 
 ---
 
-### ⚠️ Note on This Repository
-
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/grofers-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
-
-*Keywords: grofers clone, grofers clone script, grocery delivery app development, quick commerce, white label grocery, dark store, Flutter grocery app, Node.js grocery platform*
-
----
-
-<!--
-══════════════════════════════════════════════════
-TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
-══════════════════════════════════════════════════
-{APP_NAME}        Grofers Clone
-{MX_NAME}         MXDemo
-{CATEGORY}        Quick-Commerce Grocery Delivery Platform
-{DEMO_WEB}        mxdemo.mimeld.com
-{PRICE}           $2,899
-{SLUG}            grofers-clone
-{SOLUTION_URL}    https://miracuves.com/grofers-clone/
-{VERTICAL}        grocery
-
-See /tmp/verticals/grocery.txt for the vertical config used to generate this README.
-══════════════════════════════════════════════════
--->
-
----
-
-## 🏛️ Sovereign Architecture & Institutional Engineering Reference
-
-For technical teams evaluating enterprise-scale deployments, custom white-label licensing, or sovereign source code ownership:
-
-- **100% Full Source Code Ownership:** Production-grade native mobile (iOS/Android) and distributed web microservices deployed to your own private AWS/GCP cloud.
-- **Zero Marketplace Take-Rates:** Retain 100% of platform gross merchandise volume (GMV) and transaction revenue with sovereign billing infrastructure.
+Third-party names and trademarks belong to their owners. Miracuves is not affiliated with, endorsed by or sponsored by them.
